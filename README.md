@@ -1,21 +1,25 @@
-# Smart Farm Solar Platform · Team Alpha
+# Smart Farm Solar Platform
 
-A team exercise in defining software requirements and reviewing changes with Git. We worked on account access for a proposed platform where farm owners, grid operators and other stakeholders could monitor solar energy.
+**Team Alpha · Requirements engineering and Git collaboration**
 
-**[Read the five feature specifications](https://github.com/faysal-mohammad/smart-farm-solar-platform-team-alpha/blob/dev/PROJECT_FEATURES.md)** · [Review the merged changes](https://github.com/faysal-mohammad/smart-farm-solar-platform-team-alpha/pulls?q=is%3Apr+is%3Amerged)
+How should a farm owner, an energy grid operator and an administrator access the same solar monitoring platform? Our student team specified five account features for that proposed product. We developed the requirements on separate branches and combined them through five pull requests.
 
-## What the team produced
+[Read the specification](PROJECT_FEATURES.md) · [See the change history](CHANGELOG.md) · [Browse the original team draft](https://github.com/faysal-mohammad/smart-farm-solar-platform-team-alpha/blob/3eba08f9684465317bbb767aeb6a008dac11a45d/PROJECT_FEATURES.md)
 
-Each feature started on a separate branch. Five pull requests were merged into `dev`, where the combined specification lives. The original files on `main` provide the starting point for the exercise.
+## My contribution
 
-| Requirement | What the specification covers | Review |
-| --- | --- | --- |
-| T-01 · Sign in | Which roles can sign in and what happens when credentials are invalid | [#2](https://github.com/faysal-mohammad/smart-farm-solar-platform-team-alpha/pull/2) |
-| T-02 · Create an account | Unique email addresses, input validation and redirection | [#1](https://github.com/faysal-mohammad/smart-farm-solar-platform-team-alpha/pull/1) |
-| T-03 · Reset a password | Account checks, reset links and password rules | [#4](https://github.com/faysal-mohammad/smart-farm-solar-platform-team-alpha/pull/4) |
-| T-04 · Manage a profile | Editable fields, validation and confirmation | [#3](https://github.com/faysal-mohammad/smart-farm-solar-platform-team-alpha/pull/3) |
-| T-05 · Receive notifications | Alert categories and delivery expectations | [#5](https://github.com/faysal-mohammad/smart-farm-solar-platform-team-alpha/pull/5) |
+I wrote the sign-in requirements for six user roles and submitted [pull request #2](https://github.com/faysal-mohammad/smart-farm-solar-platform-team-alpha/pull/2/files). The specification covers valid and invalid credentials, the dashboard redirect and a target response time. The pull request was merged into the team's development branch.
 
-## Reading the requirements
+## Team contributions
 
-For a concrete example, open [the sign-in change](https://github.com/faysal-mohammad/smart-farm-solar-platform-team-alpha/pull/2/files). It describes the expected outcome for valid and invalid credentials across six roles. The response times in the specification are acceptance targets. This repository contains documentation and Git history, with no application to install or benchmark.
+| Task | Requirement | Author | Merged change |
+| --- | --- | --- | --- |
+| T-01 | [Sign in](PROJECT_FEATURES.md#t-01-sign-in) | @faysal-mohammad | [#2](https://github.com/faysal-mohammad/smart-farm-solar-platform-team-alpha/pull/2) |
+| T-02 | [Create an account](PROJECT_FEATURES.md#t-02-create-an-account) | @alazim6 | [#1](https://github.com/faysal-mohammad/smart-farm-solar-platform-team-alpha/pull/1) |
+| T-03 | [Reset a password](PROJECT_FEATURES.md#t-03-reset-a-password) | @elhanmansivrahman-netizen | [#4](https://github.com/faysal-mohammad/smart-farm-solar-platform-team-alpha/pull/4) |
+| T-04 | [Edit a profile](PROJECT_FEATURES.md#t-04-edit-a-profile) | @99Minhaz | [#3](https://github.com/faysal-mohammad/smart-farm-solar-platform-team-alpha/pull/3) |
+| T-05 | [Receive notifications](PROJECT_FEATURES.md#t-05-receive-notifications) | @sarjiaahmed16-spec | [#5](https://github.com/faysal-mohammad/smart-farm-solar-platform-team-alpha/pull/5) |
+
+## How to read this repository
+
+The default branch contains the consolidated specification. The original draft and reviews remain available in the project history. The team delivered requirements. The timing targets and example checks describe how a future implementation could be evaluated. This repository contains no runnable application or benchmark results.
